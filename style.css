@@ -4,6 +4,8 @@ body {
 
 }
 
+/* this is my store after css */
+
 header {
     display: flex;
     justify-content: space-around;
@@ -253,97 +255,3 @@ main {
 
 
 
-
-@media (max-width: 768px) {
-    header {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-        text-align: center;
-
-        div {
-            h1 {
-                text-align: center;
-                margin: 0;
-            }
-        }
-
-    }
-
-    .input {
-        width: 120px;
-    }
-
-    .nav {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-        margin: 0;
-        padding: 0;
-    }
-
-    .search {
-        width: 280px;
-        display: flex;
-        justify-content: center;
-    }
-
-    main {
-        #Home {
-            display: flex;
-            flex-direction: column;
-            margin: 20px;
-            gap: 20px;
-            text-align: center;
-
-            div {
-                img {
-                    height: 300px;
-                    border-radius: 20px;
-                    margin: 20px;
-                    border: black solid 2px;
-                }
-            }
-        }
-    }
-
-    main #Products .Products {
-        flex-direction: column;
-        align-items: center;
-        margin: 20px;
-    }
-
-    main #Categories .Categories {
-        flex-direction: column;
-        align-items: center;
-        margin: 20px;
-    }
-
-    main #Products .Products div {
-        width: 90%;
-        height: auto;
-    }
-
-    main #Categories .Categories div {
-        width: 90%;
-        height: auto;
-    }
-
-    .footer {
-        flex-direction: column;
-        text-align: center;
-        gap: 20px;
-    }
-
-    .footer .last {
-        margin-top: 20px;
-    }
-
-    #ContactUs .ContactUs div {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 10px;
-        flex-wrap: wrap;
-    }
-}
